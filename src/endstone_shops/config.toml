@@ -1,0 +1,2339 @@
+# Каталог магазину. Ціна покупки (buy) і продажу (sell) в одній валюті: iron, gold, diamond.
+# sell = 0 означає, що товар продати не можна. Продаж має бути дешевшим за покупку.
+# Залізо, золото і діаманти (злитки, блоки, руда) сюди не додавайте: їх обслуговує банк.
+# Після змін: /shop reload
+
+[categories.armor]
+name = "Броня"
+icon = "textures/items/iron_chestplate"
+order = 1
+
+[categories.weapons]
+name = "Зброя"
+icon = "textures/items/diamond_sword"
+order = 2
+
+[categories.tools]
+name = "Інструменти"
+icon = "textures/items/diamond_pickaxe"
+order = 3
+
+[categories.food]
+name = "Продукти"
+icon = "textures/items/bread"
+order = 4
+
+[categories.resources]
+name = "Ресурси"
+icon = "textures/items/coal"
+order = 5
+
+[categories.building]
+name = "Будівельні"
+icon = "textures/blocks/brick"
+order = 6
+
+[[items]]
+id = "leather_helmet"
+category = "armor"
+item = "minecraft:leather_helmet"
+name = "Шкіряний шолом"
+currency = "iron"
+buy = 8
+sell = 3
+
+[[items]]
+id = "leather_chestplate"
+category = "armor"
+item = "minecraft:leather_chestplate"
+name = "Шкіряний нагрудник"
+currency = "iron"
+buy = 13
+sell = 5
+
+[[items]]
+id = "leather_leggings"
+category = "armor"
+item = "minecraft:leather_leggings"
+name = "Шкіряні штани"
+currency = "iron"
+buy = 11
+sell = 4
+
+[[items]]
+id = "leather_boots"
+category = "armor"
+item = "minecraft:leather_boots"
+name = "Шкіряні чоботи"
+currency = "iron"
+buy = 7
+sell = 2
+
+[[items]]
+id = "iron_helmet"
+category = "armor"
+item = "minecraft:iron_helmet"
+name = "Залізний шолом"
+currency = "gold"
+buy = 5
+sell = 2
+
+[[items]]
+id = "iron_chestplate"
+category = "armor"
+item = "minecraft:iron_chestplate"
+name = "Залізний нагрудник"
+currency = "gold"
+buy = 8
+sell = 3
+
+[[items]]
+id = "iron_leggings"
+category = "armor"
+item = "minecraft:iron_leggings"
+name = "Залізні штани"
+currency = "gold"
+buy = 7
+sell = 2
+
+[[items]]
+id = "iron_boots"
+category = "armor"
+item = "minecraft:iron_boots"
+name = "Залізні чоботи"
+currency = "gold"
+buy = 4
+sell = 1
+
+[[items]]
+id = "golden_helmet"
+category = "armor"
+item = "minecraft:golden_helmet"
+name = "Золотий шолом"
+currency = "gold"
+buy = 3
+sell = 1
+
+[[items]]
+id = "golden_chestplate"
+category = "armor"
+item = "minecraft:golden_chestplate"
+name = "Золотий нагрудник"
+currency = "gold"
+buy = 5
+sell = 2
+
+[[items]]
+id = "golden_leggings"
+category = "armor"
+item = "minecraft:golden_leggings"
+name = "Золоті штани"
+currency = "gold"
+buy = 4
+sell = 1
+
+[[items]]
+id = "golden_boots"
+category = "armor"
+item = "minecraft:golden_boots"
+name = "Золоті чоботи"
+currency = "gold"
+buy = 2
+sell = 1
+
+[[items]]
+id = "diamond_helmet"
+category = "armor"
+item = "minecraft:diamond_helmet"
+name = "Діамантовий шолом"
+currency = "diamond"
+buy = 4
+sell = 1
+
+[[items]]
+id = "diamond_chestplate"
+category = "armor"
+item = "minecraft:diamond_chestplate"
+name = "Діамантовий нагрудник"
+currency = "diamond"
+buy = 8
+sell = 3
+
+[[items]]
+id = "diamond_leggings"
+category = "armor"
+item = "minecraft:diamond_leggings"
+name = "Діамантові штани"
+currency = "diamond"
+buy = 7
+sell = 2
+
+[[items]]
+id = "diamond_boots"
+category = "armor"
+item = "minecraft:diamond_boots"
+name = "Діамантові чоботи"
+currency = "diamond"
+buy = 4
+sell = 1
+
+[[items]]
+id = "shield"
+category = "armor"
+item = "minecraft:shield"
+name = "Щит"
+currency = "gold"
+buy = 3
+sell = 1
+
+[[items]]
+id = "wolf_armor"
+category = "armor"
+item = "minecraft:wolf_armor"
+name = "Броня для вовка"
+currency = "gold"
+buy = 3
+sell = 1
+
+[[items]]
+id = "wooden_sword"
+category = "weapons"
+item = "minecraft:wooden_sword"
+name = "Дерев'яний меч"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "stone_sword"
+category = "weapons"
+item = "minecraft:stone_sword"
+name = "Кам'яний меч"
+currency = "iron"
+buy = 8
+sell = 3
+
+[[items]]
+id = "iron_sword"
+category = "weapons"
+item = "minecraft:iron_sword"
+name = "Залізний меч"
+currency = "gold"
+buy = 4
+sell = 1
+
+[[items]]
+id = "golden_sword"
+category = "weapons"
+item = "minecraft:golden_sword"
+name = "Золотий меч"
+currency = "gold"
+buy = 2
+sell = 1
+
+[[items]]
+id = "diamond_sword"
+category = "weapons"
+item = "minecraft:diamond_sword"
+name = "Діамантовий меч"
+currency = "diamond"
+buy = 3
+sell = 1
+
+[[items]]
+id = "bow"
+category = "weapons"
+item = "minecraft:bow"
+name = "Лук"
+currency = "gold"
+buy = 4
+sell = 1
+# Луки зі скелетів завжди трохи пошкоджені: такі теж купуємо.
+sell_damaged = true
+
+[[items]]
+id = "crossbow"
+category = "weapons"
+item = "minecraft:crossbow"
+name = "Арбалет"
+currency = "gold"
+buy = 6
+sell = 2
+# Луки зі скелетів завжди трохи пошкоджені: такі теж купуємо.
+sell_damaged = true
+
+[[items]]
+id = "arrow"
+category = "weapons"
+item = "minecraft:arrow"
+name = "Стріла"
+currency = "iron"
+# Продаються й стріли з ефектами (сповільнення тощо): це той самий предмет.
+buy = 2
+sell = 1
+
+[[items]]
+id = "wooden_pickaxe"
+category = "tools"
+item = "minecraft:wooden_pickaxe"
+name = "Дерев'яна кирка"
+currency = "iron"
+buy = 5
+sell = 1
+
+[[items]]
+id = "wooden_axe"
+category = "tools"
+item = "minecraft:wooden_axe"
+name = "Дерев'яна сокира"
+currency = "iron"
+buy = 5
+sell = 1
+
+[[items]]
+id = "wooden_shovel"
+category = "tools"
+item = "minecraft:wooden_shovel"
+name = "Дерев'яна лопата"
+currency = "iron"
+buy = 3
+sell = 1
+
+[[items]]
+id = "wooden_hoe"
+category = "tools"
+item = "minecraft:wooden_hoe"
+name = "Дерев'яна мотика"
+currency = "iron"
+buy = 3
+sell = 1
+
+[[items]]
+id = "stone_pickaxe"
+category = "tools"
+item = "minecraft:stone_pickaxe"
+name = "Кам'яна кирка"
+currency = "iron"
+buy = 10
+sell = 4
+
+[[items]]
+id = "stone_axe"
+category = "tools"
+item = "minecraft:stone_axe"
+name = "Кам'яна сокира"
+currency = "iron"
+buy = 10
+sell = 4
+
+[[items]]
+id = "stone_shovel"
+category = "tools"
+item = "minecraft:stone_shovel"
+name = "Кам'яна лопата"
+currency = "iron"
+buy = 6
+sell = 2
+
+[[items]]
+id = "stone_hoe"
+category = "tools"
+item = "minecraft:stone_hoe"
+name = "Кам'яна мотика"
+currency = "iron"
+buy = 6
+sell = 2
+
+[[items]]
+id = "iron_pickaxe"
+category = "tools"
+item = "minecraft:iron_pickaxe"
+name = "Залізна кирка"
+currency = "gold"
+buy = 5
+sell = 2
+
+[[items]]
+id = "iron_axe"
+category = "tools"
+item = "minecraft:iron_axe"
+name = "Залізна сокира"
+currency = "gold"
+buy = 5
+sell = 2
+
+[[items]]
+id = "iron_shovel"
+category = "tools"
+item = "minecraft:iron_shovel"
+name = "Залізна лопата"
+currency = "gold"
+buy = 3
+sell = 1
+
+[[items]]
+id = "iron_hoe"
+category = "tools"
+item = "minecraft:iron_hoe"
+name = "Залізна мотика"
+currency = "gold"
+buy = 3
+sell = 1
+
+[[items]]
+id = "golden_pickaxe"
+category = "tools"
+item = "minecraft:golden_pickaxe"
+name = "Золота кирка"
+currency = "gold"
+buy = 3
+sell = 1
+
+[[items]]
+id = "golden_axe"
+category = "tools"
+item = "minecraft:golden_axe"
+name = "Золота сокира"
+currency = "gold"
+buy = 3
+sell = 1
+
+[[items]]
+id = "golden_shovel"
+category = "tools"
+item = "minecraft:golden_shovel"
+name = "Золота лопата"
+currency = "gold"
+buy = 2
+sell = 1
+
+[[items]]
+id = "golden_hoe"
+category = "tools"
+item = "minecraft:golden_hoe"
+name = "Золота мотика"
+currency = "gold"
+buy = 2
+sell = 1
+
+[[items]]
+id = "diamond_pickaxe"
+category = "tools"
+item = "minecraft:diamond_pickaxe"
+name = "Діамантова кирка"
+currency = "diamond"
+buy = 4
+sell = 1
+
+[[items]]
+id = "diamond_axe"
+category = "tools"
+item = "minecraft:diamond_axe"
+name = "Діамантова сокира"
+currency = "diamond"
+buy = 4
+sell = 1
+
+[[items]]
+id = "diamond_shovel"
+category = "tools"
+item = "minecraft:diamond_shovel"
+name = "Діамантова лопата"
+currency = "diamond"
+buy = 2
+sell = 1
+
+[[items]]
+id = "diamond_hoe"
+category = "tools"
+item = "minecraft:diamond_hoe"
+name = "Діамантова мотика"
+currency = "diamond"
+buy = 2
+sell = 1
+
+[[items]]
+id = "bread"
+category = "food"
+item = "minecraft:bread"
+name = "Хліб"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "baked_potato"
+category = "food"
+item = "minecraft:baked_potato"
+name = "Печена картопля"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "cooked_chicken"
+category = "food"
+item = "minecraft:cooked_chicken"
+name = "Смажена курка"
+currency = "iron"
+buy = 3
+sell = 1
+
+[[items]]
+id = "cooked_cod"
+category = "food"
+item = "minecraft:cooked_cod"
+name = "Смажена тріска"
+currency = "iron"
+buy = 3
+sell = 1
+
+[[items]]
+id = "cooked_salmon"
+category = "food"
+item = "minecraft:cooked_salmon"
+name = "Смажений лосось"
+currency = "iron"
+buy = 3
+sell = 1
+
+[[items]]
+id = "cooked_porkchop"
+category = "food"
+item = "minecraft:cooked_porkchop"
+name = "Смажена свинина"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "cooked_mutton"
+category = "food"
+item = "minecraft:cooked_mutton"
+name = "Смажена баранина"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "pumpkin_pie"
+category = "food"
+item = "minecraft:pumpkin_pie"
+name = "Гарбузовий пиріг"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "cooked_beef"
+category = "food"
+item = "minecraft:cooked_beef"
+name = "Стейк"
+currency = "iron"
+buy = 5
+sell = 2
+
+[[items]]
+id = "golden_carrot"
+category = "food"
+item = "minecraft:golden_carrot"
+name = "Золота морква"
+currency = "gold"
+buy = 2
+sell = 1
+
+[[items]]
+id = "golden_apple"
+category = "food"
+item = "minecraft:golden_apple"
+name = "Золоте яблуко"
+currency = "diamond"
+buy = 2
+sell = 1
+
+[[items]]
+id = "coal"
+category = "resources"
+item = "minecraft:coal"
+name = "Вугілля"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "charcoal"
+category = "resources"
+item = "minecraft:charcoal"
+name = "Деревне вугілля"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "copper_ingot"
+category = "resources"
+item = "minecraft:copper_ingot"
+name = "Мідний злиток"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "bone"
+category = "resources"
+item = "minecraft:bone"
+name = "Кістка"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "string"
+category = "resources"
+item = "minecraft:string"
+name = "Нитка"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "gunpowder"
+category = "resources"
+item = "minecraft:gunpowder"
+name = "Порох"
+currency = "iron"
+buy = 3
+sell = 1
+
+[[items]]
+id = "spider_eye"
+category = "resources"
+item = "minecraft:spider_eye"
+name = "Павуче око"
+currency = "iron"
+buy = 3
+sell = 1
+
+[[items]]
+id = "redstone"
+category = "resources"
+item = "minecraft:redstone"
+name = "Редстоун"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "lapis_lazuli"
+category = "resources"
+item = "minecraft:lapis_lazuli"
+name = "Лазурит"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "quartz"
+category = "resources"
+item = "minecraft:quartz"
+name = "Кварц"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "amethyst_shard"
+category = "resources"
+item = "minecraft:amethyst_shard"
+name = "Уламок аметисту"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "prismarine_shard"
+category = "resources"
+item = "minecraft:prismarine_shard"
+name = "Призмариновий уламок"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "glowstone_dust"
+category = "resources"
+item = "minecraft:glowstone_dust"
+name = "Світлопил"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "slime_ball"
+category = "resources"
+item = "minecraft:slime_ball"
+name = "Слиз"
+currency = "iron"
+buy = 6
+sell = 2
+
+[[items]]
+id = "prismarine_crystals"
+category = "resources"
+item = "minecraft:prismarine_crystals"
+name = "Призмаринові кристали"
+currency = "iron"
+buy = 6
+sell = 2
+
+[[items]]
+id = "magma_cream"
+category = "resources"
+item = "minecraft:magma_cream"
+name = "Згусток магми"
+currency = "iron"
+buy = 6
+sell = 2
+
+[[items]]
+id = "obsidian"
+category = "resources"
+item = "minecraft:obsidian"
+name = "Обсидіан"
+currency = "gold"
+buy = 2
+sell = 1
+
+[[items]]
+id = "crying_obsidian"
+category = "resources"
+item = "minecraft:crying_obsidian"
+name = "Плакучий обсидіан"
+currency = "gold"
+buy = 3
+sell = 1
+
+[[items]]
+id = "ender_pearl"
+category = "resources"
+item = "minecraft:ender_pearl"
+name = "Ендер-перлина"
+currency = "gold"
+buy = 3
+sell = 1
+
+[[items]]
+id = "blaze_rod"
+category = "resources"
+item = "minecraft:blaze_rod"
+name = "Стержень іфрита"
+currency = "gold"
+buy = 4
+sell = 1
+
+[[items]]
+id = "emerald"
+category = "resources"
+item = "minecraft:emerald"
+name = "Смарагд"
+currency = "gold"
+buy = 2
+sell = 1
+
+[[items]]
+id = "cobblestone"
+category = "building"
+item = "minecraft:cobblestone"
+name = "Кругляк"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "stone"
+category = "building"
+item = "minecraft:stone"
+name = "Камінь"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "deepslate"
+category = "building"
+item = "minecraft:deepslate"
+name = "Глибосланець"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "cobbled_deepslate"
+category = "building"
+item = "minecraft:cobbled_deepslate"
+name = "Кругляк глибосланцю"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "sand"
+category = "building"
+item = "minecraft:sand"
+name = "Пісок"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "gravel"
+category = "building"
+item = "minecraft:gravel"
+name = "Гравій"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "dirt"
+category = "building"
+item = "minecraft:dirt"
+name = "Земля"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "netherrack"
+category = "building"
+item = "minecraft:netherrack"
+name = "Незерак"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "stone_bricks"
+category = "building"
+item = "minecraft:stone_bricks"
+name = "Кам'яна цегла"
+currency = "iron"
+buy = 3
+sell = 1
+
+[[items]]
+id = "glass"
+category = "building"
+item = "minecraft:glass"
+name = "Скло"
+currency = "iron"
+buy = 3
+sell = 1
+
+[[items]]
+id = "sandstone"
+category = "building"
+item = "minecraft:sandstone"
+name = "Пісковик"
+currency = "iron"
+buy = 3
+sell = 1
+
+[[items]]
+id = "brick"
+category = "building"
+item = "minecraft:brick"
+name = "Цегла"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "bricks"
+category = "building"
+item = "minecraft:bricks"
+name = "Цегляний блок"
+currency = "iron"
+buy = 8
+sell = 2
+
+[[items]]
+id = "glass_pane"
+category = "building"
+item = "minecraft:glass_pane"
+name = "Скляна панель"
+currency = "iron"
+buy = 1
+sell = 0
+
+[[items]]
+id = "torch"
+category = "building"
+item = "minecraft:torch"
+name = "Смолоскип"
+currency = "iron"
+buy = 1
+sell = 0
+
+[[items]]
+id = "oak_log"
+category = "building"
+group = "Дерево"
+item = "minecraft:oak_log"
+name = "Дубова колода"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "oak_planks"
+category = "building"
+group = "Дерево"
+item = "minecraft:oak_planks"
+name = "Дубові дошки"
+currency = "iron"
+buy = 1
+sell = 0
+
+[[items]]
+id = "spruce_log"
+category = "building"
+group = "Дерево"
+item = "minecraft:spruce_log"
+name = "Ялинова колода"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "spruce_planks"
+category = "building"
+group = "Дерево"
+item = "minecraft:spruce_planks"
+name = "Ялинові дошки"
+currency = "iron"
+buy = 1
+sell = 0
+
+[[items]]
+id = "birch_log"
+category = "building"
+group = "Дерево"
+item = "minecraft:birch_log"
+name = "Березова колода"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "birch_planks"
+category = "building"
+group = "Дерево"
+item = "minecraft:birch_planks"
+name = "Березові дошки"
+currency = "iron"
+buy = 1
+sell = 0
+
+[[items]]
+id = "jungle_log"
+category = "building"
+group = "Дерево"
+item = "minecraft:jungle_log"
+name = "Тропічна колода"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "jungle_planks"
+category = "building"
+group = "Дерево"
+item = "minecraft:jungle_planks"
+name = "Тропічні дошки"
+currency = "iron"
+buy = 1
+sell = 0
+
+[[items]]
+id = "acacia_log"
+category = "building"
+group = "Дерево"
+item = "minecraft:acacia_log"
+name = "Акацієва колода"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "acacia_planks"
+category = "building"
+group = "Дерево"
+item = "minecraft:acacia_planks"
+name = "Акацієві дошки"
+currency = "iron"
+buy = 1
+sell = 0
+
+[[items]]
+id = "dark_oak_log"
+category = "building"
+group = "Дерево"
+item = "minecraft:dark_oak_log"
+name = "Темно-дубова колода"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "dark_oak_planks"
+category = "building"
+group = "Дерево"
+item = "minecraft:dark_oak_planks"
+name = "Темно-дубові дошки"
+currency = "iron"
+buy = 1
+sell = 0
+
+[[items]]
+id = "mangrove_log"
+category = "building"
+group = "Дерево"
+item = "minecraft:mangrove_log"
+name = "Мангрова колода"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "mangrove_planks"
+category = "building"
+group = "Дерево"
+item = "minecraft:mangrove_planks"
+name = "Мангрові дошки"
+currency = "iron"
+buy = 1
+sell = 0
+
+[[items]]
+id = "cherry_log"
+category = "building"
+group = "Дерево"
+item = "minecraft:cherry_log"
+name = "Вишнева колода"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "cherry_planks"
+category = "building"
+group = "Дерево"
+item = "minecraft:cherry_planks"
+name = "Вишневі дошки"
+currency = "iron"
+buy = 1
+sell = 0
+
+[[items]]
+id = "pale_oak_log"
+category = "building"
+group = "Дерево"
+item = "minecraft:pale_oak_log"
+name = "Колода блідого дуба"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "pale_oak_planks"
+category = "building"
+group = "Дерево"
+item = "minecraft:pale_oak_planks"
+name = "Дошки блідого дуба"
+currency = "iron"
+buy = 1
+sell = 0
+
+[[items]]
+id = "crimson_stem"
+category = "building"
+group = "Дерево"
+item = "minecraft:crimson_stem"
+name = "Багряне стебло"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "crimson_planks"
+category = "building"
+group = "Дерево"
+item = "minecraft:crimson_planks"
+name = "Багряні дошки"
+currency = "iron"
+buy = 1
+sell = 0
+
+[[items]]
+id = "poplar_log"
+category = "building"
+group = "Дерево"
+item = "minecraft:poplar_log"
+name = "Колода з тополі"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "poplar_wood"
+category = "building"
+group = "Дерево"
+item = "minecraft:poplar_wood"
+name = "Деревина тополі"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "stripped_poplar_log"
+category = "building"
+group = "Дерево"
+item = "minecraft:stripped_poplar_log"
+name = "Обтесана колода з тополі"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "poplar_planks"
+category = "building"
+group = "Дерево"
+item = "minecraft:poplar_planks"
+name = "Дошки з тополі"
+currency = "iron"
+buy = 1
+sell = 0
+
+[[items]]
+id = "orange_poplar_leaves"
+category = "building"
+group = "Дерево"
+item = "minecraft:orange_poplar_leaves"
+name = "Помаранчеве листя тополі"
+currency = "iron"
+buy = 2
+sell = 0
+
+[[items]]
+id = "yellow_poplar_leaves"
+category = "building"
+group = "Дерево"
+item = "minecraft:yellow_poplar_leaves"
+name = "Жовте листя тополі"
+currency = "iron"
+buy = 2
+sell = 0
+
+[[items]]
+id = "red_poplar_leaves"
+category = "building"
+group = "Дерево"
+item = "minecraft:red_poplar_leaves"
+name = "Червоне листя тополі"
+currency = "iron"
+buy = 2
+sell = 0
+
+[[items]]
+id = "white_wool"
+category = "building"
+group = "Вовна"
+item = "minecraft:white_wool"
+name = "Біла вовна"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "white_terracotta"
+category = "building"
+group = "Теракота"
+item = "minecraft:white_terracotta"
+name = "Біла теракота"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "orange_wool"
+category = "building"
+group = "Вовна"
+item = "minecraft:orange_wool"
+name = "Помаранчева вовна"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "orange_terracotta"
+category = "building"
+group = "Теракота"
+item = "minecraft:orange_terracotta"
+name = "Помаранчева теракота"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "magenta_wool"
+category = "building"
+group = "Вовна"
+item = "minecraft:magenta_wool"
+name = "Пурпурова вовна"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "magenta_terracotta"
+category = "building"
+group = "Теракота"
+item = "minecraft:magenta_terracotta"
+name = "Пурпурова теракота"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "light_blue_wool"
+category = "building"
+group = "Вовна"
+item = "minecraft:light_blue_wool"
+name = "Блакитна вовна"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "light_blue_terracotta"
+category = "building"
+group = "Теракота"
+item = "minecraft:light_blue_terracotta"
+name = "Блакитна теракота"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "yellow_wool"
+category = "building"
+group = "Вовна"
+item = "minecraft:yellow_wool"
+name = "Жовта вовна"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "yellow_terracotta"
+category = "building"
+group = "Теракота"
+item = "minecraft:yellow_terracotta"
+name = "Жовта теракота"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "lime_wool"
+category = "building"
+group = "Вовна"
+item = "minecraft:lime_wool"
+name = "Лаймова вовна"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "lime_terracotta"
+category = "building"
+group = "Теракота"
+item = "minecraft:lime_terracotta"
+name = "Лаймова теракота"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "pink_wool"
+category = "building"
+group = "Вовна"
+item = "minecraft:pink_wool"
+name = "Рожева вовна"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "pink_terracotta"
+category = "building"
+group = "Теракота"
+item = "minecraft:pink_terracotta"
+name = "Рожева теракота"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "gray_wool"
+category = "building"
+group = "Вовна"
+item = "minecraft:gray_wool"
+name = "Сіра вовна"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "gray_terracotta"
+category = "building"
+group = "Теракота"
+item = "minecraft:gray_terracotta"
+name = "Сіра теракота"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "light_gray_wool"
+category = "building"
+group = "Вовна"
+item = "minecraft:light_gray_wool"
+name = "Світло-сіра вовна"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "light_gray_terracotta"
+category = "building"
+group = "Теракота"
+item = "minecraft:light_gray_terracotta"
+name = "Світло-сіра теракота"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "cyan_wool"
+category = "building"
+group = "Вовна"
+item = "minecraft:cyan_wool"
+name = "Бірюзова вовна"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "cyan_terracotta"
+category = "building"
+group = "Теракота"
+item = "minecraft:cyan_terracotta"
+name = "Бірюзова теракота"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "purple_wool"
+category = "building"
+group = "Вовна"
+item = "minecraft:purple_wool"
+name = "Фіолетова вовна"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "purple_terracotta"
+category = "building"
+group = "Теракота"
+item = "minecraft:purple_terracotta"
+name = "Фіолетова теракота"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "blue_wool"
+category = "building"
+group = "Вовна"
+item = "minecraft:blue_wool"
+name = "Синя вовна"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "blue_terracotta"
+category = "building"
+group = "Теракота"
+item = "minecraft:blue_terracotta"
+name = "Синя теракота"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "brown_wool"
+category = "building"
+group = "Вовна"
+item = "minecraft:brown_wool"
+name = "Коричнева вовна"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "brown_terracotta"
+category = "building"
+group = "Теракота"
+item = "minecraft:brown_terracotta"
+name = "Коричнева теракота"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "green_wool"
+category = "building"
+group = "Вовна"
+item = "minecraft:green_wool"
+name = "Зелена вовна"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "green_terracotta"
+category = "building"
+group = "Теракота"
+item = "minecraft:green_terracotta"
+name = "Зелена теракота"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "red_wool"
+category = "building"
+group = "Вовна"
+item = "minecraft:red_wool"
+name = "Червона вовна"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "red_terracotta"
+category = "building"
+group = "Теракота"
+item = "minecraft:red_terracotta"
+name = "Червона теракота"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "black_wool"
+category = "building"
+group = "Вовна"
+item = "minecraft:black_wool"
+name = "Чорна вовна"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "black_terracotta"
+category = "building"
+group = "Теракота"
+item = "minecraft:black_terracotta"
+name = "Чорна теракота"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "white_concrete"
+category = "building"
+group = "Бетон"
+item = "minecraft:white_concrete"
+name = "Білий бетон"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "white_concrete_powder"
+category = "building"
+group = "Бетонний порошок"
+item = "minecraft:white_concrete_powder"
+name = "Білий бетонний порошок"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "orange_concrete"
+category = "building"
+group = "Бетон"
+item = "minecraft:orange_concrete"
+name = "Помаранчевий бетон"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "orange_concrete_powder"
+category = "building"
+group = "Бетонний порошок"
+item = "minecraft:orange_concrete_powder"
+name = "Помаранчевий бетонний порошок"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "magenta_concrete"
+category = "building"
+group = "Бетон"
+item = "minecraft:magenta_concrete"
+name = "Пурпуровий бетон"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "magenta_concrete_powder"
+category = "building"
+group = "Бетонний порошок"
+item = "minecraft:magenta_concrete_powder"
+name = "Пурпуровий бетонний порошок"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "light_blue_concrete"
+category = "building"
+group = "Бетон"
+item = "minecraft:light_blue_concrete"
+name = "Блакитний бетон"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "light_blue_concrete_powder"
+category = "building"
+group = "Бетонний порошок"
+item = "minecraft:light_blue_concrete_powder"
+name = "Блакитний бетонний порошок"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "yellow_concrete"
+category = "building"
+group = "Бетон"
+item = "minecraft:yellow_concrete"
+name = "Жовтий бетон"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "yellow_concrete_powder"
+category = "building"
+group = "Бетонний порошок"
+item = "minecraft:yellow_concrete_powder"
+name = "Жовтий бетонний порошок"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "lime_concrete"
+category = "building"
+group = "Бетон"
+item = "minecraft:lime_concrete"
+name = "Лаймовий бетон"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "lime_concrete_powder"
+category = "building"
+group = "Бетонний порошок"
+item = "minecraft:lime_concrete_powder"
+name = "Лаймовий бетонний порошок"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "pink_concrete"
+category = "building"
+group = "Бетон"
+item = "minecraft:pink_concrete"
+name = "Рожевий бетон"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "pink_concrete_powder"
+category = "building"
+group = "Бетонний порошок"
+item = "minecraft:pink_concrete_powder"
+name = "Рожевий бетонний порошок"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "gray_concrete"
+category = "building"
+group = "Бетон"
+item = "minecraft:gray_concrete"
+name = "Сірий бетон"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "gray_concrete_powder"
+category = "building"
+group = "Бетонний порошок"
+item = "minecraft:gray_concrete_powder"
+name = "Сірий бетонний порошок"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "light_gray_concrete"
+category = "building"
+group = "Бетон"
+item = "minecraft:light_gray_concrete"
+name = "Світло-сірий бетон"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "light_gray_concrete_powder"
+category = "building"
+group = "Бетонний порошок"
+item = "minecraft:light_gray_concrete_powder"
+name = "Світло-сірий бетонний порошок"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "cyan_concrete"
+category = "building"
+group = "Бетон"
+item = "minecraft:cyan_concrete"
+name = "Бірюзовий бетон"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "cyan_concrete_powder"
+category = "building"
+group = "Бетонний порошок"
+item = "minecraft:cyan_concrete_powder"
+name = "Бірюзовий бетонний порошок"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "purple_concrete"
+category = "building"
+group = "Бетон"
+item = "minecraft:purple_concrete"
+name = "Фіолетовий бетон"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "purple_concrete_powder"
+category = "building"
+group = "Бетонний порошок"
+item = "minecraft:purple_concrete_powder"
+name = "Фіолетовий бетонний порошок"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "blue_concrete"
+category = "building"
+group = "Бетон"
+item = "minecraft:blue_concrete"
+name = "Синій бетон"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "blue_concrete_powder"
+category = "building"
+group = "Бетонний порошок"
+item = "minecraft:blue_concrete_powder"
+name = "Синій бетонний порошок"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "brown_concrete"
+category = "building"
+group = "Бетон"
+item = "minecraft:brown_concrete"
+name = "Коричневий бетон"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "brown_concrete_powder"
+category = "building"
+group = "Бетонний порошок"
+item = "minecraft:brown_concrete_powder"
+name = "Коричневий бетонний порошок"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "green_concrete"
+category = "building"
+group = "Бетон"
+item = "minecraft:green_concrete"
+name = "Зелений бетон"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "green_concrete_powder"
+category = "building"
+group = "Бетонний порошок"
+item = "minecraft:green_concrete_powder"
+name = "Зелений бетонний порошок"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "red_concrete"
+category = "building"
+group = "Бетон"
+item = "minecraft:red_concrete"
+name = "Червоний бетон"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "red_concrete_powder"
+category = "building"
+group = "Бетонний порошок"
+item = "minecraft:red_concrete_powder"
+name = "Червоний бетонний порошок"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "black_concrete"
+category = "building"
+group = "Бетон"
+item = "minecraft:black_concrete"
+name = "Чорний бетон"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "black_concrete_powder"
+category = "building"
+group = "Бетонний порошок"
+item = "minecraft:black_concrete_powder"
+name = "Чорний бетонний порошок"
+currency = "iron"
+buy = 4
+sell = 1
+
+[categories.farming]
+name = "Фермерство"
+icon = "textures/items/wheat"
+order = 7
+
+[[items]]
+id = "rotten_flesh"
+category = "farming"
+group = "Сире м'ясо"
+item = "minecraft:rotten_flesh"
+name = "Гнила плоть"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "beef"
+category = "farming"
+group = "Сире м'ясо"
+item = "minecraft:beef"
+name = "Сира яловичина"
+currency = "iron"
+buy = 3
+sell = 1
+
+[[items]]
+id = "porkchop"
+category = "farming"
+group = "Сире м'ясо"
+item = "minecraft:porkchop"
+name = "Сира свинина"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "chicken"
+category = "farming"
+group = "Сире м'ясо"
+item = "minecraft:chicken"
+name = "Сира курка"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "mutton"
+category = "farming"
+group = "Сире м'ясо"
+item = "minecraft:mutton"
+name = "Сира баранина"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "rabbit"
+category = "farming"
+group = "Сире м'ясо"
+item = "minecraft:rabbit"
+name = "Сирий кролик"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "cod"
+category = "farming"
+group = "Сире м'ясо"
+item = "minecraft:cod"
+name = "Сира тріска"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "salmon"
+category = "farming"
+group = "Сире м'ясо"
+item = "minecraft:salmon"
+name = "Сирий лосось"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "wheat"
+category = "farming"
+group = "Рослини"
+item = "minecraft:wheat"
+name = "Пшениця"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "wheat_seeds"
+category = "farming"
+group = "Рослини"
+item = "minecraft:wheat_seeds"
+name = "Насіння пшениці"
+currency = "iron"
+buy = 1
+sell = 0
+
+[[items]]
+id = "carrot"
+category = "farming"
+group = "Рослини"
+item = "minecraft:carrot"
+name = "Морква"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "potato"
+category = "farming"
+group = "Рослини"
+item = "minecraft:potato"
+name = "Картопля"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "poisonous_potato"
+category = "farming"
+group = "Рослини"
+item = "minecraft:poisonous_potato"
+name = "Отруйна картопля"
+currency = "iron"
+buy = 1
+sell = 0
+
+[[items]]
+id = "beetroot"
+category = "farming"
+group = "Рослини"
+item = "minecraft:beetroot"
+name = "Буряк"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "beetroot_seeds"
+category = "farming"
+group = "Рослини"
+item = "minecraft:beetroot_seeds"
+name = "Насіння буряка"
+currency = "iron"
+buy = 1
+sell = 0
+
+[[items]]
+id = "pumpkin"
+category = "farming"
+group = "Рослини"
+item = "minecraft:pumpkin"
+name = "Гарбуз"
+currency = "iron"
+buy = 3
+sell = 1
+
+[[items]]
+id = "melon_slice"
+category = "farming"
+group = "Рослини"
+item = "minecraft:melon_slice"
+name = "Скибка кавуна"
+currency = "iron"
+buy = 1
+sell = 0
+
+[[items]]
+id = "melon"
+category = "farming"
+group = "Рослини"
+item = "minecraft:melon"
+name = "Кавун"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "sugar_cane"
+category = "farming"
+group = "Рослини"
+item = "minecraft:sugar_cane"
+name = "Цукрова тростина"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "cocoa_beans"
+category = "farming"
+group = "Рослини"
+item = "minecraft:cocoa_beans"
+name = "Какао-боби"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "sweet_berries"
+category = "farming"
+group = "Рослини"
+item = "minecraft:sweet_berries"
+name = "Солодкі ягоди"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "glow_berries"
+category = "farming"
+group = "Рослини"
+item = "minecraft:glow_berries"
+name = "Світні ягоди"
+currency = "iron"
+buy = 3
+sell = 1
+
+[[items]]
+id = "apple"
+category = "farming"
+group = "Рослини"
+item = "minecraft:apple"
+name = "Яблуко"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "kelp"
+category = "farming"
+group = "Рослини"
+item = "minecraft:kelp"
+name = "Ламінарія"
+currency = "iron"
+buy = 1
+sell = 0
+
+[[items]]
+id = "bamboo"
+category = "farming"
+group = "Рослини"
+item = "minecraft:bamboo"
+name = "Бамбук"
+currency = "iron"
+buy = 1
+sell = 0
+
+[[items]]
+id = "cactus"
+category = "farming"
+group = "Рослини"
+item = "minecraft:cactus"
+name = "Кактус"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "brown_mushroom"
+category = "farming"
+group = "Рослини"
+item = "minecraft:brown_mushroom"
+name = "Коричневий гриб"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "red_mushroom"
+category = "farming"
+group = "Рослини"
+item = "minecraft:red_mushroom"
+name = "Червоний гриб"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "nether_wart"
+category = "farming"
+group = "Рослини"
+item = "minecraft:nether_wart"
+name = "Нарост незеру"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "egg"
+category = "farming"
+group = "З тварин"
+item = "minecraft:egg"
+name = "Яйце"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "feather"
+category = "farming"
+group = "З тварин"
+item = "minecraft:feather"
+name = "Пір'я"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "leather"
+category = "farming"
+group = "З тварин"
+item = "minecraft:leather"
+name = "Шкіра"
+currency = "iron"
+buy = 3
+sell = 1
+
+[[items]]
+id = "honey_bottle"
+category = "farming"
+group = "З тварин"
+item = "minecraft:honey_bottle"
+name = "Пляшка меду"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "honeycomb"
+category = "farming"
+group = "З тварин"
+item = "minecraft:honeycomb"
+name = "Стільник"
+currency = "iron"
+buy = 3
+sell = 1
+
+[[items]]
+id = "milk_bucket"
+category = "farming"
+group = "З тварин"
+item = "minecraft:milk_bucket"
+name = "Відро молока"
+currency = "iron"
+buy = 3
+sell = 1
+
+[[items]]
+id = "rabbit_hide"
+category = "farming"
+group = "З тварин"
+item = "minecraft:rabbit_hide"
+name = "Кроляча шкурка"
+currency = "iron"
+buy = 2
+sell = 1
+
+[[items]]
+id = "rabbit_foot"
+category = "farming"
+group = "З тварин"
+item = "minecraft:rabbit_foot"
+name = "Кроляча лапка"
+currency = "iron"
+buy = 8
+sell = 2
+
+[[items]]
+id = "bucket"
+category = "tools"
+item = "minecraft:bucket"
+name = "Відро"
+currency = "iron"
+buy = 4
+sell = 1
+
+[[items]]
+id = "water_bucket"
+category = "tools"
+item = "minecraft:water_bucket"
+name = "Відро води"
+currency = "iron"
+buy = 5
+sell = 0
+
+[[items]]
+id = "lava_bucket"
+category = "tools"
+item = "minecraft:lava_bucket"
+name = "Відро лави"
+currency = "iron"
+buy = 15
+sell = 0
+
+[[items]]
+id = "oak_sapling"
+category = "farming"
+group = "Саджанці"
+item = "minecraft:oak_sapling"
+name = "Саджанець дуба"
+currency = "iron"
+buy = 3
+sell = 0
+
+[[items]]
+id = "spruce_sapling"
+category = "farming"
+group = "Саджанці"
+item = "minecraft:spruce_sapling"
+name = "Саджанець ялини"
+currency = "iron"
+buy = 3
+sell = 0
+
+[[items]]
+id = "birch_sapling"
+category = "farming"
+group = "Саджанці"
+item = "minecraft:birch_sapling"
+name = "Саджанець берези"
+currency = "iron"
+buy = 3
+sell = 0
+
+[[items]]
+id = "jungle_sapling"
+category = "farming"
+group = "Саджанці"
+item = "minecraft:jungle_sapling"
+name = "Саджанець тропічного дерева"
+currency = "iron"
+buy = 3
+sell = 0
+
+[[items]]
+id = "acacia_sapling"
+category = "farming"
+group = "Саджанці"
+item = "minecraft:acacia_sapling"
+name = "Саджанець акації"
+currency = "iron"
+buy = 3
+sell = 0
+
+[[items]]
+id = "dark_oak_sapling"
+category = "farming"
+group = "Саджанці"
+item = "minecraft:dark_oak_sapling"
+name = "Саджанець темного дуба"
+currency = "iron"
+buy = 3
+sell = 0
+
+[[items]]
+id = "mangrove_propagule"
+category = "farming"
+group = "Саджанці"
+item = "minecraft:mangrove_propagule"
+name = "Пропагула мангрового дерева"
+currency = "iron"
+buy = 3
+sell = 0
+
+[[items]]
+id = "cherry_sapling"
+category = "farming"
+group = "Саджанці"
+item = "minecraft:cherry_sapling"
+name = "Саджанець вишні"
+currency = "iron"
+buy = 3
+sell = 0
+
+[[items]]
+id = "pale_oak_sapling"
+category = "farming"
+group = "Саджанці"
+item = "minecraft:pale_oak_sapling"
+name = "Саджанець блідого дуба"
+currency = "iron"
+buy = 3
+sell = 0
+
+[[items]]
+id = "poplar_sapling"
+category = "farming"
+group = "Саджанці"
+item = "minecraft:poplar_sapling"
+name = "Паросток тополі"
+currency = "iron"
+buy = 3
+sell = 0
+
+[[items]]
+id = "azalea"
+category = "farming"
+group = "Саджанці"
+item = "minecraft:azalea"
+name = "Азалія"
+currency = "iron"
+buy = 3
+sell = 0
+
+[[items]]
+id = "flowering_azalea"
+category = "farming"
+group = "Саджанці"
+item = "minecraft:flowering_azalea"
+name = "Квітуча азалія"
+currency = "iron"
+buy = 3
+sell = 0
+
+[[items]]
+id = "crimson_fungus"
+category = "farming"
+group = "Саджанці"
+item = "minecraft:crimson_fungus"
+name = "Багряний гриб"
+currency = "iron"
+buy = 3
+sell = 0
+
+[[items]]
+id = "warped_fungus"
+category = "farming"
+group = "Саджанці"
+item = "minecraft:warped_fungus"
+name = "Викривлений гриб"
+currency = "iron"
+buy = 3
+sell = 0
+
+[[items]]
+id = "cat_spawn_egg"
+category = "farming"
+group = "Тварини"
+item = "minecraft:cat_spawn_egg"
+name = "Яйце призову кота"
+currency = "diamond"
+buy = 32
+sell = 0
+
